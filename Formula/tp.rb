@@ -5,21 +5,21 @@
 class Tp < Formula
   desc "Spec-to-task lifecycle manager for AI coding agents"
   homepage "https://github.com/deligoez/tp"
-  version "1.37.0"
+  version "1.38.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/deligoez/tp/releases/download/v1.37.0/tp_1.37.0_macOS_x86_64.tar.gz"
-      sha256 "b6031a7385cfda5c4e7788b7f47503aee370d3c819146faaf3b0dd8157fcbbdf"
+      url "https://github.com/deligoez/tp/releases/download/v1.38.0/tp_1.38.0_macOS_x86_64.tar.gz"
+      sha256 "912534f14c27c330917770ad6f8a5bc7fbbf1fa6b65aca5d7c43526fad7a44d5"
 
       define_method(:install) do
         bin.install "tp"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/deligoez/tp/releases/download/v1.37.0/tp_1.37.0_macOS_arm64.tar.gz"
-      sha256 "51e0053068f5c171ae010bac20b3b6afade254d71cae51f184f1c0bc5bc803a5"
+      url "https://github.com/deligoez/tp/releases/download/v1.38.0/tp_1.38.0_macOS_arm64.tar.gz"
+      sha256 "d670421f04aa21e7e47946cd329f88892a5170dbdaa30ce1a50f8ea0ef3ccba9"
 
       define_method(:install) do
         bin.install "tp"
@@ -29,15 +29,15 @@ class Tp < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/deligoez/tp/releases/download/v1.37.0/tp_1.37.0_linux_x86_64.tar.gz"
-      sha256 "7faa1cf40152d8313713659ca0617aa99814b831d6b1b7cbd8414bf9c1d68111"
+      url "https://github.com/deligoez/tp/releases/download/v1.38.0/tp_1.38.0_linux_x86_64.tar.gz"
+      sha256 "bcafbed802c0777469260a9a3911cd076f2be06107dd49913ec4d974b33d8e0d"
       define_method(:install) do
         bin.install "tp"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/deligoez/tp/releases/download/v1.37.0/tp_1.37.0_linux_arm64.tar.gz"
-      sha256 "2d79b3a31e57b544bb617bbf1bde2b680ee216966e7eeb403d58438eaba69dc2"
+      url "https://github.com/deligoez/tp/releases/download/v1.38.0/tp_1.38.0_linux_arm64.tar.gz"
+      sha256 "18f424d3aa8c16224950fc304f8b22d7de24bade920ea89ec6aad20345f74d2f"
       define_method(:install) do
         bin.install "tp"
       end
