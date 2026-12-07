@@ -5,21 +5,21 @@
 class DeligoezHc < Formula
   desc "Hunk-based atomic git commits for AI agents"
   homepage "https://github.com/deligoez/hc"
-  version "0.13.0"
+  version "0.13.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/deligoez/hc/releases/download/v0.13.0/hc_0.13.0_macOS_x86_64.tar.gz"
-      sha256 "e60469f4143276015fa545ced6a7275f64669b726fe6c90264c3b4101baac5e3"
+      url "https://github.com/deligoez/hc/releases/download/v0.13.1/hc_0.13.1_macOS_x86_64.tar.gz"
+      sha256 "f4ad6fd283a8eda4f88b0da900f81b7c7250f3b0f803933a4e5fc552cf2bf8a1"
 
       define_method(:install) do
         bin.install "hc"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/deligoez/hc/releases/download/v0.13.0/hc_0.13.0_macOS_arm64.tar.gz"
-      sha256 "fdbf1d70d5f222c363fc1af89e016064a0bef4d9695182cf3929f0cd45746039"
+      url "https://github.com/deligoez/hc/releases/download/v0.13.1/hc_0.13.1_macOS_arm64.tar.gz"
+      sha256 "e014c506192c58f2812814c631ddd07d724e4448ead8a46c20a52fa17561bb98"
 
       define_method(:install) do
         bin.install "hc"
@@ -29,15 +29,15 @@ class DeligoezHc < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/deligoez/hc/releases/download/v0.13.0/hc_0.13.0_linux_x86_64.tar.gz"
-      sha256 "e99ee05d2c80e72b9ee76ddadce6b9c8e22c0038047a53f118029debfcf1ebe6"
+      url "https://github.com/deligoez/hc/releases/download/v0.13.1/hc_0.13.1_linux_x86_64.tar.gz"
+      sha256 "85fb38384afb2e96fd62b0038767e9411bfa7e71a0c76a26babe175277ddf6a2"
       define_method(:install) do
         bin.install "hc"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/deligoez/hc/releases/download/v0.13.0/hc_0.13.0_linux_arm64.tar.gz"
-      sha256 "e7a9f5b2cad319aecea830514b9cad4f6f5d32ac546c2ae6ce8a3785af7482ce"
+      url "https://github.com/deligoez/hc/releases/download/v0.13.1/hc_0.13.1_linux_arm64.tar.gz"
+      sha256 "76e0fc2bdf04a79fe475d29b7dff665d8878f05b4959f263499842566de0947b"
       define_method(:install) do
         bin.install "hc"
       end
