@@ -1,25 +1,25 @@
 class Ev < Formula
   desc "Agent-first home inventory"
   homepage "https://github.com/deligoez/ev"
-  version "0.34.0"
+  version "0.34.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/deligoez/ev/releases/download/v0.34.0/ev-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "f787b0f3c9df347b6c8512ebb3647de4e1c401cd1302cce9cf782b1809ffffd1"
+      url "https://github.com/deligoez/ev/releases/download/v0.34.2/ev-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "30bbd7a522ab05dd9a37486d4d919644c5d9c2054f08fe46d6672dba6c374fab"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/deligoez/ev/releases/download/v0.34.0/ev-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "86f38c300ac63ac1d75eaa34dd5857f5d6826a2b18031ae9c76b1aeade6a2027"
+      url "https://github.com/deligoez/ev/releases/download/v0.34.2/ev-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "181c8a2b5c4d7dd14e99d48a02160bfcc7fbbf557e6bbacd7066caba75ba2db1"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/deligoez/ev/releases/download/v0.34.0/ev-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "87b5ca7aad214a30bd23541bcbeb1224a48ae8438d472b5913164f4ef5e7bf69"
+      url "https://github.com/deligoez/ev/releases/download/v0.34.2/ev-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "b582b1ed62408324a4d2ff8853e99310438ce11a83df5e022e7c4fda016948a8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/deligoez/ev/releases/download/v0.34.0/ev-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "e5ff1da3e55b70037d9d5cb628a56bec6c53792c55804fb8d5b2bc64c62dcb32"
+      url "https://github.com/deligoez/ev/releases/download/v0.34.2/ev-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "274d4fc58a895067db5ac18a856fbeb3f14ed827e853826cf1a890d800eb9216"
     end
   end
   license "MIT"
